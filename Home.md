@@ -30,6 +30,7 @@ namespace ExampleMod
 You'll also need to add the following prerequisites from [MelonLoader](https://github.com/LavaGang/MelonLoader) into your `AssemblyInfo.cs`
 
 `MelonInfo()` Requires 4 arguments: `Type` Mod class, `string` Mod Name, `string` Version, `string` Author.
+
 We highly suggest using [Semantic Versioning](https://semver.org/) for your version.
 ```csharp
 using MelonLoader;
