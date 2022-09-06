@@ -1,4 +1,4 @@
-## KitchenLib Wiki
+# KitchenLib Wiki
 
 A library for modding Unity game PlateUp.
 
