@@ -1,4 +1,4 @@
-## Custom Appliances
+# Custom Appliances
 
 To create appliances, you will need to create a class using `CustomAppliance` as a subclass, and register it `OnApplicationStart()` as done in the following example.
 
