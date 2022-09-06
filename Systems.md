@@ -1,4 +1,4 @@
-## Registering Systems
+# Registering Systems
 
 Registering systems can be done one of two ways, either you can forcefully register it after everything else, or you can put it in a different namespace allowing it to be registered automatically.
 
