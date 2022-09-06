@@ -2,7 +2,7 @@
 
 To create appliances, you will need to create a class using `CustomAppliance` as a subclass, and register it `OnApplicationStart()` as done in the following example.
 
-## Creating Custom Appliances
+## Creating Custom Appliances Example
 First you will need to create your Appliance class
 
 ```csharp
@@ -31,6 +31,8 @@ public class Mod : BaseMod
 
 ## Built-In Appliance Overrides
 As seen in the previous example, you have access to some overrides when creating an Appliance. The following is a list of the variables.
+
+Note: This list is not yet complete.
 
 `string Description` - Description of the Appliance
 
