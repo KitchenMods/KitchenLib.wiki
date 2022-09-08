@@ -114,9 +114,17 @@ Note: This list is not yet complete.
 
 `void OnRegister(Appliance appliance)` - Method is called once Appliance is registered
 
+`bool ForceIsRotationPossible()` - Force the base `IsPossible()` to the result of `IsRotationPossible()`
+
+`bool IsRotationPossible(InteractionData data)`
+
 `bool PreRotate(InteractionData data)` - Method is called before Appliance is rotated `return true / false` if you want to complete the base rotation code
 
 `void PostRotate(InteractionData data)` - Method is called after Appliance is rotated
+
+`bool ForceIsInteractionPossible()` - Force the base `IsPossible()` to the result of `IsInteractionPossible()`
+
+`bool IsInteractionPossible(InteractionData data)`
 
 `bool PreInteract(InteractionData data)` - Method is called before Appliance is interacted`return true / false` if you want to complete the base interaction code
 
