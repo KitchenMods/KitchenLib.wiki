@@ -28,8 +28,8 @@ KitchenLib comes with a number of QOL utilities, as well as some helper classes.
 
 `FieldInfo GetField<T>(string fieldName, BindingFlags flags)` - This is used to get a `FieldInfo` with built-in caching
 
-# SpawnUtils
+## SpawnUtils
 
-`Entity SpawnApplianceBlueprint(int id, float priceModifier, int forcePrice)` - This is used to spawn an Appliance by ID
+`Entity SpawnApplianceBlueprintAtPlayer(int id, float priceModifier, int forcePrice)` - This is used to spawn an Appliance by ID
 
-`Entity SpawnApplianceBlueprint<CustomAppliance>(float priceModifier, int forcePrice)` This is used to spawn an Appliance by class
+`Entity SpawnApplianceBlueprintAtPlayer<CustomAppliance>(float priceModifier, int forcePrice)` This is used to spawn an Appliance by class
