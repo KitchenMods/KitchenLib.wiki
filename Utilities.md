@@ -30,6 +30,10 @@ KitchenLib comes with a number of QOL utilities, as well as some helper classes.
 
 ## SpawnUtils
 
-`Entity SpawnApplianceBlueprintAtPlayer(int id, float priceModifier, int forcePrice)` - This is used to spawn an Appliance by ID
+`Entity SpawnApplianceBlueprintAtPlayer(int id, float priceModifier, int forcePrice)` - This is used to spawn an Appliance by ID (At the host)
 
-`Entity SpawnApplianceBlueprintAtPlayer<CustomAppliance>(float priceModifier, int forcePrice)` This is used to spawn an Appliance by class
+`Entity SpawnApplianceBlueprintAtPlayer<CustomAppliance>(float priceModifier, int forcePrice)` This is used to spawn an Appliance by class (At the host)
+
+`Entity SpawnApplianceBlueprint(int id, float priceModifier, int forcePrice)` - This is used to spawn an Appliance by ID
+
+`Entity SpawnApplianceBlueprint<CustomAppliance>(float priceModifier, int forcePrice)` This is used to spawn an Appliance by class
