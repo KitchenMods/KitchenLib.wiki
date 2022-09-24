@@ -56,11 +56,9 @@ The base game has two core interaction systems, `ItemInteractionSystem` and `App
 `ApplianceInteractionSystem` - This system is run when an appliance is interaction with during the night (Editing Mode)
 
 Some notable interaction systems are as follows:
-
-`RotateAppliances`
-
-`OpenLetter`
-
-`HandleDumbWaiters`
-
-`UseOrderMachine`
+```cs
+RotateAppliances
+OpenLetter
+HandleDumbWaiters
+UseOrderMachine
+```
