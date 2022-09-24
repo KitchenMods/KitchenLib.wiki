@@ -28,7 +28,7 @@ Appliances are anything you can see in the game world, including trees, walls, d
 
 To make a Custom Appliance, you need to register a new GDO as explained above with `AddAppliance<>()`
 
-An example on Custom Appliances can be found ***here***
+An example on Custom Appliances can be found [here](https://github.com/KitchenMods/KitchenLib/wiki/CustomAppliances)
 
 ---
 
@@ -42,7 +42,7 @@ Items are the holdable objects you find in the game world (*typically only found
 
 To make a Custom Item, you need to register a new GDO as explained above with `AddItem<>()`
 
-An example on Custom Items can be found [here](https://github.com/KitchenMods/KitchenLib/wiki/CustomAppliances)
+An example on Custom Items can be found [here](https://github.com/KitchenMods/KitchenLib/wiki/CustomItems)
 
 ---
 
