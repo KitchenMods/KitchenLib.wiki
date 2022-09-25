@@ -91,3 +91,7 @@ bool IsInteractionPossible(InteractionData data) { return true; } // When this r
 bool PreInteract(InteractionData data, bool isSecondary) { return false; } // When this returns TRUE the base InteractAppliance() will run. (isSecondary will return TRUE when holding SPACE_BAR)
 void PostInteract(InteractionData data) { } // This fires after the interaction is complete.
 ```
+
+---
+
+Credits to : Rolo on Discord for information about `OccupancyLayer`, `PreventSale`, `SellOnlyAsDuplicate`, `RarityTier`, and `ShoppingTags`
