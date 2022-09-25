@@ -39,7 +39,7 @@ EntryAnimation EntryAnimation // This is the animation played when the Appliance
 ExitAnimation ExitAnimation // This is the animation played when the Appliance is destroyed
 bool ForceHighInteractionPriority // *When TRUE this Appliance will be interacted with over another Appliance if they're in the same tile space (ie. Default & Wall spaces)
 bool IsAnUpgrade // *Is never used.
-bool IsNonCrated // *When FALSE, this Appliance will not be in a crate in the workshop.
+bool IsNonCrated // When FALSE, this Appliance will not be in a crate in the workshop.
 bool IsNonInteractive // *When TRUE this Appliance can't be interacted with.
 bool IsPurchaseable // *When TRUE this Appliance won't appear in shops.
 bool IsPurchaseableAsUpgrade // *When TRUE this Appliance won't appear in shops.
@@ -59,7 +59,7 @@ List<Appliance> Upgrades // What can this Appliance upgrade into in a Blueprint 
 bool StapleWhenMissing //
 PriceTier PriceTier // *Determines what the price of this Appliance is (If PurchaseCost is not already set).
 
-Item CrateItem // *This determines what Item is displayed when the Appliance is in the workshop.
+Item CrateItem // This determines what Item is displayed when the Appliance is in the workshop.
 IEffectCondition EffectCondition // *Determines when this Effect is applied.
 IEffectRange EffectRange // *Determines how far this Appliance affects other objects.
 EffectRepresentation EffectRepresentation // *Determines which Icon is shown for Effects
