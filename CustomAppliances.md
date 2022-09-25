@@ -48,8 +48,8 @@ string Name // This is the Name of the Appliance
 bool PreventSale // When TRUE you are unable to trash this Appliance.
 int PurchaseCost // This is the cost of the Appliance
 RarityTier RarityTier // This does not affect game-play, only changes the color of the blueprint border.
-List<Appliance> RequiresForShop //
-List<Process> RequiresProcessForShop //
+List<Appliance> RequiresForShop // *What Appliances are required to spawn in shop.
+List<Process> RequiresProcessForShop // *What Processes are required to spawn in shop.
 bool SellOnlyAsDuplicate // *When TRUE this Appliance can only be trashed if it isn't required by another Appliance or has a copy
 ShoppingTags ShoppingTags // *Categories used for shop generating.
 ShopRequirementFilter ShopRequirementFilter //
