@@ -39,12 +39,15 @@ using MelonLoader;
 [assembly: MelonGame("It's Happening", "PlateUp")]
 ```
 
+
 ## Base mod example (BepInEx)
 
 _The following is an example on how to use KitchenLib with your mod. This example will be used throughout this documentation._
 
 `base()` Requires 2 arguments: `string compatibleVersions`, and `Assembly assem`.
 **You are required to use [Semantic Versioning](https://semver.org/) for PlateUp Version Compatibility.**
+
+For your main `Mod` class, you are required to assign a `BepInPlugin()` attribute with 3 arguments: `string modID`, `string modName`, and `string modVersion`
 ```csharp
 using BepInEx;
 
