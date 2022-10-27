@@ -1,3 +1,14 @@
+# Index
+[Appliances](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#appliances)
+
+[CrateSets](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#cratesets)
+
+[Decors](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#decors)
+
+[Dishes](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#dishes)
+
+<br><br>
+
 # Appliances
 
 ## What is an Appliance?
