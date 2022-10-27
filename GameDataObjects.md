@@ -14,11 +14,11 @@ We have created some base classes to assist in making all of these custom GDOs s
 
 ## GameDataObjects
 
-`CustomAppliance`, `CustomItem`, `CustomDish`
+`CustomAppliance`, `CustomItem`, `CustomDish`, etc.
 
 Each of these classes can be registered with `AddGameDataObject<>()`
 
-___
+---
 
 ## Processes
 
@@ -28,11 +28,69 @@ On top of Processes, we also have ApplianceProcesses and ItemProcesses. (*These 
 
 These classes can be registered with `AddSubProcess<>()`
 
-___
+---
 
 **Note: All of the helper methods above will return their corresponding classes.**
 
-___
+---
+
+<br><br>
+
+## Creating Custom GameDataObjects (GDOs)
+
+To create a custom GDO you will need to create a new class for each GDO, basing off KitchenLib's built-in helper classes.
+
+All Custom GDOs have the following fields.
+
+```cs
+int ID // The ID used to reference the GDO (Leave this as default to generate an ID on runtime\)
+string UniqueNameID // This is used to generate an ID at runtime if ID is default.
+int BaseGameDataObjectID // This is used to use another GDO as a base for a custom - default: -1
+```
+
+```cs
+public class ExampleAppliance : CustomAppliance
+{
+    public override string UniqueNameID { get { return "myexampleappliance"; } } // Setting the UniqueNameID ( Used to generate GDO ID )
+    public override string Name { get { return "My Example Appliance"; } } // Setting the name of the Appliance
+    public override PriceTier { get { return PriceTier.Cheap; } } // Setting the Price of the Appliance
+
+    public override void OnRegister(GameDataObject gameDataObject)
+    {
+        Mod.Log("Registered: " + gameDataObject.UniqueNameID);
+    }
+}
+```
+
+<br><br>
+
+## Registering Custom GameDataObjects (GDOs)
+
+To register Custom GDOs there are 2 different ways to do it depending on what version of KitchenLib you're using.
+
+### Register with MelonLoader
+
+```cs
+public class Mod : BaseMod
+{
+    public override void OnInitializeMelon()
+    {
+        AddGameDataObject<GameDataObject>();
+    }
+}
+```
+
+### Register with BepInEx
+
+```cs
+public class Mod : BaseMod
+{
+    void OnStart()
+    {
+        AddGameDataObject<GameDataObject>();
+    }
+}
+```
 
 <br><br>
 
