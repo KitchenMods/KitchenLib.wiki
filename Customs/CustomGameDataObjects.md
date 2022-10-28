@@ -505,6 +505,14 @@ PlayerCosmetics are the cosmetic outfits the player ( and customers ) can wear
 CosmeticType CosmeticType // The type of Cosmetic
 GameObject Visual // The prefab to be used to display the PlayerCosmetic
 
+/*
+ * Values with default values
+ */
+ List<RestaurantSetting> CustomerSettings // default: new List<RestaurantSetting>()
+ bool DisableInGame // default: false
+ bool IsDefault // default: false
+ bool BlockHats // default: false
+
 
 * Unconfirmed information about variable.
 ```
