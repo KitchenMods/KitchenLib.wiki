@@ -17,6 +17,30 @@
 
 [Items](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#items)
 
+[ItemGroups](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#itemgroups)
+
+[LayoutProfiles](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#layoutprofiles)
+
+[LevelUpgradeSets](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#levelupgradesets)
+
+[PlayerCosmetics](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#playercosmetics)
+
+[Processes](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#processes)
+
+[RandomUpgradeSets](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#randomupgradesets)
+
+[Researches](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#researches)
+
+[Shops](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#shops)
+
+[ThemeUnlocks](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#themeunlocks)
+
+[Unlocks](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#unlocks)
+
+[UnlockCards](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#unlockcards)
+
+[WorkshopRecipes](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#workshoprecipes)
+
 <br><br>
 
 # Appliances
@@ -305,6 +329,8 @@ Appliance SpawnHolder // *Which Appliance is used for Spawns
 
 * Unconfirmed information about variable.
 ```
+
+
 <br><br>
 # Items
 
@@ -365,3 +391,374 @@ Information about `ItemStorageFlags`, `ItemCategory`, `AllowSplitMerging`, `Spli
 
 ### Rolo
 Information about `SplitSubItem`, `SplitByComponents `, and `SplitByComponentsHolder`
+
+
+<br><br>
+# ItemGroups
+
+## What is an ItemGroup?
+
+ItemGroups are (**WIP**)
+
+## Overrides
+
+`CustomItemGroup` has a number of overrides which can be used to alter various aspects of the Custom ItemGroup being registered.
+
+```cs
+/*
+ * ItemGroup is a subclass of Item, therefore contains all the same values as Item, as well as the extras listed below.
+ */
+
+/*
+ * Values with default values
+ */
+ 
+List<ItemGroup.ItemSet> DerivedSets // default: new List<ItemGroup.ItemSet>()
+bool CanContainSide // When TRUE this ItemGroup can have sides. - default: false
+bool ApplyProcessesToComponents// default: false
+bool AutoCollapsing // default: false
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# LayoutProfiles
+
+## What is a LayoutProfile?
+
+LayoutProfiles are used to generate the maps found in the game.
+
+## Overrides
+
+`CustomLayoutProfile` has a number of overrides which can be used to alter various aspects of the Custom LayoutProfile being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+
+LayoutGraph Graph //
+GameDataObject Table // Which GameDataObject to use as Tables
+GameDataObject Counter // Which GameDataObject to use as Counters
+Appliance ExternalBin // Which Appliance to use as the External Bin 
+Appliance WallPiece // Which Appliance to use as Wall Pieces
+Appliance InternalWallPiece // Which Appliance to use as Internal Wall Pieces
+Appliance StreetPiece // Which Appliance to use as Street Pieces
+LocalisationObject<BasicInfo> Info //
+
+/*
+ * Values with default values
+ */
+int MaximumTables // The maximum amount of tables to spawn - default: 3
+List<GameDataObject> RequiredAppliances // What Appliances need to be spawned - default: new List<GameDataObject>()
+string Name // The name of the LayoutProfile - default: "New Layout"
+string Description // The description of the LayoutProfile - default: "A new layout type for your restaurants!"
+List<Item.ItemProcess> DerivedProcesses // The ItemProcesses assigned to this Item - default: new List<Item.ItemProcess>()
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# LevelUpgradeSets
+
+## What is a LevelUpgradeSet?
+
+LevelUpgradeSets are used to to determine what Upgrades should be unlocked at which Levels
+
+## Overrides
+
+`CustomLevelUpgradeSet` has a number of overrides which can be used to alter various aspects of the Custom LevelUpgradeSet being registered.
+
+```cs
+/*
+ * Values with default values
+ */
+List<LevelUpgrade> Upgrades // List of all the different Upgrades - default: new List<LevelUpgrade>()
+
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# PlayerCosmetics
+
+## What is an PlayerCosmetic?
+
+PlayerCosmetics are the cosmetic outfits the player ( and customers ) can wear
+
+## Overrides
+
+**These are not updated for the Halloween Update ( 1.1.0 ) yet**
+
+`CustomPlayerCosmetic` has a number of overrides which can be used to alter various aspects of the Custom PlayerCosmetic being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+CosmeticType CosmeticType // The type of Cosmetic
+GameObject Visual // The prefab to be used to display the PlayerCosmetic
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# Processes
+
+## What is a Process?
+
+Processes are used to determine what Appliances can change Items
+
+## Overrides
+
+`CustomProcess` has a number of overrides which can be used to alter various aspects of the Custom Process being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+
+GameDataObject BasicEnablingAppliance // Which Appliance can enable this Process
+Process IsPseudoprocessFor //
+LocalisationObject<ProcessInfo> Info //
+
+ /*
+ * Values with default values
+ */
+ 
+int EnablingApplianceCount // How many Appliances are used to enable this Process - default: 1
+bool CanObfuscateProgress // When TRUE this Process can be obfuscated - default: false
+string Icon // The Icon that is displayed above an Item when this Process can be used - default: "!"
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# RandomUpgradeSets
+
+## What is a RandomSetUpgrade?
+
+RandomUpgradeSets are used to determine what Appliances can change Items
+
+## Overrides
+
+`RandomUpgradeSets` has a number of overrides which can be used to alter various aspects of the Custom RandomUpgradeSet being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+
+UpgradeRewardTier Tier // What the outcome of the restraunt was after game (ie. Failure, Low, Medium, High)
+
+ /*
+ * Values with default values
+ */
+ 
+List<IUpgrade> Rewards // The different IUpgrades which can be provided - default: new List<IUpgrade>()
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# Researches
+
+**It is believed this GDO is no-longer used in-game**
+
+## What is a Research?
+
+Researches are... (**WIP**)
+
+## Overrides
+
+`CustomResearch` has a number of overrides which can be used to alter various aspects of the Custom Research being registered.
+
+```cs
+
+ /*
+ * Values with default values
+ */
+ 
+int RequiredResearch // Final reward for the Research - default: 0
+List<IUpgrade> Rewards // default: new List<IUpgrade>()
+List<Research> EnablesResearchOf // default: new List<Research>()
+List<Research> RequiresForResearch // default: new List<Research>()
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# Shops
+
+## What is a Shop?
+
+Shops are the Appliances that spawn at the end / start of each day
+
+## Overrides
+
+`CustomShop` has a number of overrides which can be used to alter various aspects of the Custom Shop being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+
+ShopType Type // The Type of Shop category ( ie. Advanced, Cosmetic, etc. )
+
+ /*
+ * Values with default values
+ */
+ 
+List<Appliance> Stock // What Appliances can be found in the Shop - default: new List<Appliance>()
+List<Decor> Decors // What Decors can be found in the Shop - default: new List<Decor>()
+int ItemsForSaleCount // How many Appliances to sell - default: 3
+int WallpapersForSaleCount // How many Decors to sell - default: 6
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# ThemeUnlocks
+
+## What is a ThemeUnlock?
+
+ThemeUnlocks are the different restaurant themes you can select throughout a run ( ie. Affordable, Exclusive, etc.)
+
+## Overrides
+
+`CustomThemeUnlock` has a number of overrides which can be used to alter various aspects of the Custom ThemeUnlock being registered.
+
+```cs
+/*
+ * ThemeUnlock is a subclass of Unlock, therefore contains all the same values as Unlock, as well as the extras listed below.
+ */
+
+/*
+ * Values without default values
+ */
+
+DecorationType Type //
+ThemeUnlock ParentTheme1 //
+ThemeUnlock ParentTheme2 //
+
+ /*
+ * Values with default values
+ */
+ 
+bool IsPrimary // default: false
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# Unlocks
+
+## What is an Unlock?
+
+Unlocks are a base class for various other unlockables ( it. Cards, Themes, etc.)
+
+**NOTE: UNLOCKS ARE ABSTRACT GDOs AND ARE UNABLE TO BE REGISTERED BY THEMSELVES**
+
+## Overrides
+
+`CustomUnlock` has a number of overrides which can be used to alter various aspects of the Custom Unlock being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+
+UnlockGroup UnlockGroup //
+CardType CardType //
+DishCustomerChange CustomerMultiplier // 
+
+ /*
+ * Values with default values
+ */
+ 
+Unlock.RewardLevel ExpReward // default: Unlock.RewardLevel.Medium
+bool IsUnlockable // default: false
+int MinimumFranchiseTier // default: 0
+bool IsSpecificFranchiseTier // default: false
+float SelectionBias // default: 0f
+List<Unlock> Requires // default: new List<Unlock>()
+List<Unlock> BlockedBy // default: new List<Unlock>()
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# UnlockCards
+
+## What is an UnlockCard?
+
+UnlockCards are are various cards that can be selected throughout a run
+
+## Overrides
+
+`CustomUnlockCard` has a number of overrides which can be used to alter various aspects of the Custom UnlockCard being registered.
+
+```cs
+/*
+ * UnlockCard is a subclass of Unlock, therefore contains all the same values as Unlock, as well as the extras listed below.
+ */
+
+ /*
+ * Values with default values
+ */
+ 
+List<UnlockEffect> Effects // default: new List<UnlockEffect>()
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# WorkshopRecipes
+
+## What is a WorkshopRecipe?
+
+WorkshopRecipes are the crafting recipes used in the main lobby's garage 
+
+## Overrides
+
+`CustomWorkshopRecipe` has a number of overrides which can be used to alter various aspects of the Custom WorkshopRecipe being registered.
+
+```cs
+/*
+ * Values without default values
+ */
+
+IWorkshopProduct Output //
+
+ /*
+ * Values with default values
+ */
+ 
+List<IWorkshopIndividualCondition> Conditions // default: new List<IWorkshopIndividualCondition>()
+List<IWorkshopGroupCondition> GroupConditions // default: new List<IWorkshopGroupCondition>()
+
+
+* Unconfirmed information about variable.
+```
