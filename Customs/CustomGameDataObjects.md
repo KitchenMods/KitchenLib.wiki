@@ -494,8 +494,6 @@ PlayerCosmetics are the cosmetic outfits the player ( and customers ) can wear
 
 ## Overrides
 
-**These are not updated for the Halloween Update ( 1.1.0 ) yet**
-
 `CustomPlayerCosmetic` has a number of overrides which can be used to alter various aspects of the Custom PlayerCosmetic being registered.
 
 ```cs
