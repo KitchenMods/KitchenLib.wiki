@@ -53,6 +53,7 @@ using BepInEx;
 
 namespace ExampleMod
 {
+    [BepInProcess("PlateUp.exe")]
     [BepInPlugin("examplemod", "Example Mod", "1.0.0")]
     public class Mod : BaseMod
     {
