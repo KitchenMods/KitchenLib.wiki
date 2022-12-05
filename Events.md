@@ -8,7 +8,7 @@ To use Events, you need to create your Event listener ( We suggest creating this
 ```cs
 public override void OnInitializeMelon()
 {
-    Events.BuildGameDataEvent += (s, args)
+    Events.BuildGameDataEvent += (s, args) =>
     {
         Mod.Log("BuildGameData was called!");
     };
@@ -19,7 +19,7 @@ public override void OnInitializeMelon()
 ```cs
 public void Start()
 {
-    Events.BuildGameDataEvent += (s, args)
+    Events.BuildGameDataEvent += (s, args) =>
     {
         Mod.Log("BuildGameData was called!");
     };
@@ -39,6 +39,8 @@ PlayerViewEvent
     AudioClip audioClip
 
 PreferencesSaveEvent
+
+PerformInitialSetupEvent
 
 MainMenuView_SetupMenusEvent
     MainMenuView instance

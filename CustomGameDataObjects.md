@@ -768,3 +768,52 @@ List<IWorkshopGroupCondition> GroupConditions // default: new List<IWorkshopGrou
 
 * Unconfirmed information about variable.
 ```
+
+
+<br><br>
+# CompositeUnlockPacks
+
+## What is a CompositeUnlockPack?
+
+CompositeUnlockPacks ...(**WIP**)
+
+## Overrides
+
+`CustomCompositeUnlockPack` has a number of overrides which can be used to alter various aspects of the Custom CompositeUnlockPack being registered.
+
+```cs
+ /*
+ * Values with default values
+ */
+ 
+List<UnlockPack> Packs // default: new List<UnlockPack>()
+
+
+* Unconfirmed information about variable.
+```
+
+
+<br><br>
+# ModularUnlockPacks
+
+## What is a ModularUnlockPack?
+
+ModularUnlockPacks ...(**WIP**) 
+
+## Overrides
+
+`CustomWorkshopRecipe` has a number of overrides which can be used to alter various aspects of the Custom WorkshopRecipe being registered.
+
+```cs
+ /*
+ * Values with default values
+ */
+ 
+List<IUnlockSet> Sets // default: new List<IUnlockSet>()
+List<IUnlockFilter> Filter // default: new List<IUnlockFilter>()
+List<IUnlockSorter> Sorters // default: new List<IUnlockSorter>()
+List<ConditionalOptions> ConditionalOptions // default: new List<ConditionalOptions>()
+
+
+* Unconfirmed information about variable.
+```

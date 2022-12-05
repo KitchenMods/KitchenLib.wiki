@@ -19,9 +19,9 @@ _The following is an example on how to use KitchenLib with your mod. This exampl
 ```csharp
 namespace ExampleMod
 {
-    public class Mod : BaseMod
+    public class Main : BaseMod
     {
-        public Mod() : base("examplemod", ">=1.0.0 <=1.0.5") { }
+        public Main() : base("examplemod", ">=1.0.0 <=1.0.5") { }
     }
 }
 
@@ -34,6 +34,7 @@ You'll also need to add the following prerequisites from [MelonLoader](https://g
 **You are required to use [Semantic Versioning](https://semver.org/) for Mod Version.**
 ```csharp
 using MelonLoader;
+using KitchenLib;
 
 [assembly: MelonInfo(typeof(ExampleMod.Mod), "Example Mod", "1.0.0", "StarFluxGames")]
 [assembly: MelonGame("It's Happening", "PlateUp")]
@@ -45,19 +46,44 @@ using MelonLoader;
 _The following is an example on how to use KitchenLib with your mod. This example will be used throughout this documentation._
 
 `base()` Requires 2 arguments: `string compatibleVersions`, and `Assembly assem`.
+
 **You are required to use [Semantic Versioning](https://semver.org/) for PlateUp Version Compatibility.**
 
-For your main `Mod` class, you are required to assign a `BepInPlugin()` attribute with 3 arguments: `string modID`, `string modName`, and `string modVersion`
+For your main `Main` class, you are required to assign a `BepInPlugin()` attribute with 3 arguments: `string modID`, `string modName`, and `string modVersion`
 ```csharp
 using BepInEx;
+using KitchenLib;
 
 namespace ExampleMod
 {
     [BepInProcess("PlateUp.exe")]
     [BepInPlugin("examplemod", "Example Mod", "1.0.0")]
-    public class Mod : BaseMod
+    public class Main : BaseMod
     {
-        public Mod() : base(">=1.0.0 <=1.0.5", Assembly.GetCallingAssembly() { }
+        public Main() : base(">=1.0.0 <=1.0.5", Assembly.GetCallingAssembly() { }
+    }
+}
+
+```
+
+
+## Base mod example (Workshop)
+
+_The following is an example on how to use KitchenLib with your mod. This example will be used throughout this documentation._
+
+`base()` Requires 4 arguments: `string modName`, `string modVersion`, `string compatibleVersions`, and `Assembly assem`.
+
+**You are required to use [Semantic Versioning](https://semver.org/) for PlateUp Version Compatibility.**
+
+For your main `Main` class, you are required to assign a `BepInPlugin()` attribute with 3 arguments: `string modID`, `string modName`, and `string modVersion`
+```csharp
+using KitchenLib;
+
+namespace ExampleMod
+{
+    public class Main : BaseMod
+    {
+        public Main() : base("Example Mod", "1.0.0", ">=1.0.0 <=1.0.5", Assembly.GetCallingAssembly() { }
     }
 }
 

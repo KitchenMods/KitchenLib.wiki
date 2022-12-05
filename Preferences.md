@@ -43,4 +43,6 @@ The different types of values which can be saved in Preferences.
 ```cs
 BoolPreference : BasePreference
 StringPreference : BasePreference
+IntPreference : BasePreference
+FloatPreference : BasePreference
 ```

@@ -99,6 +99,8 @@ void Save(string file = "UserData/KitchenLib/preferences.dat") // used to save p
 ```cs
 MethodInfo GetMethod<T>(string methodName, BindingFlags flags = BindingFlags.NonPublic | BindingFlags.Instance) // Used to get MethodInfo (With Caching)
 FieldInfo GetField<T>(string fieldName, BindingFlags flags = BindingFlags.NonPublic | BindingFlags.Instance) // Used to get FieldInfo (With Caching)
+MethodInfo GetMethod<T>(string methodName) // Used to get MethodInfo (With Caching)
+FieldInfo GetField<T>(string fieldName) // Used to get FieldInfo (With Caching)
 ```
 
 ## ResourceUtils

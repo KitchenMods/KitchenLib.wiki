@@ -120,4 +120,7 @@ ThemeUnlock
 Unlock
 UnlockCard
 WorkshopRecipe
+CustomUnlockPack
+CustomCompositeUnlockPack
+CustomModularUnlockPack
 ```
