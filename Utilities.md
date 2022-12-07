@@ -26,6 +26,8 @@ GameObject GetChildObject(GameObject prefab, string path) // Used to get a child
 
 ```cs
 GameDataObject GetExistingGDO(int id) // Used to get a GDO already in the base game.
+CustomGameDataObject GetCustomGameDataObject(int id) // Used to get a Custom GDO.
+CustomGameDataObject GetCustomGameDataObject<T>() // Used to get a Custom GDO.
 ```
 
 ## KitchenPropertiesUtils
@@ -113,6 +115,7 @@ Sprite LoadSpriteFromTexture(Texture2D SpriteTexture, float PixelsPerUnit = 100.
 Sprite LoadSpriteFromFile(string FilePath, float PixelsPerUnit = 100.0f)
 Sprite LoadSpriteFromResources(string resourcePath, float PixelsPerUnit = 100.0f)
 byte[] GetResource(Assembly asm, string ResourceName)
+string FindModPath(Assembly assembly, bool isNonWorkshop = false)
 ```
 
 ## SpawnUtils

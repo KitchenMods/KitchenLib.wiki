@@ -41,6 +41,10 @@
 
 [WorkshopRecipes](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#workshoprecipes)
 
+[CustomCompositeUnlockPack](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#compositeunlockpacks)
+
+[ModularUnlockPacks](https://github.com/KitchenMods/KitchenLib/wiki/CustomGameDataObjects#modularunlockpacks)
+
 <br><br>
 
 # Appliances
@@ -208,14 +212,14 @@ GameObject DisplayPrefab
  */
  
 string AchievementName // The name of the achievement assigned in Steam - default: ""
-List<Dish.MenuItem> UnlocksMenuItems // What menu items are unlocked - default: new List<Dish.MenuItem>()
-HashSet<Dish.IngredientUnlock> UnlocksIngredients // What ingredients are unlocked - default: new HashSet<Dish.IngredientUnlock>()
+List<Dish.MenuItem> ResultingMenuItems // What menu items are unlocked - default: new List<Dish.MenuItem>()
+HashSet<Dish.IngredientUnlock> IngredientsUnlocks // What ingredients are unlocked - default: new HashSet<Dish.IngredientUnlock>()
 HashSet<Dish.IngredientUnlock> ExtraOrderUnlocks // What extra orders are unlocked - default: new HashSet<Dish.IngredientUnlock>()
 List<string> StartingNameSet // The names the restaurant can start as when this is the first dish. - default: new List<string>()
 HashSet<Item> MinimumIngredients // *What items are required for this Dish - default: new HashSet<Item>()
 HashSet<Process> RequiredProcesses // What Processes are required for this Dish - default: new HashSet<Process>()
 HashSet<Item> BlockProviders // What Item Providers to block from functioning. - default: new HashSet<Item>()
-HashSet<Dish> PrerequisiteDishes // *What Dishes are required for this Dish - default: new HashSet<Dish>()
+HashSet<Dish> PrerequisiteDishesEditor // *What Dishes are required for this Dish - default: new HashSet<Dish>()
 
 
 * Unconfirmed information about variable.
@@ -361,7 +365,7 @@ Appliance DedicatedAppliance // *The Appliance that is used to get this Item.
  * Values with default values
  */
  
-List<Item.ItemProcess> DerivedProcesses // The ItemProcesses assigned to this Item - default: new List<Item.ItemProcess>()
+List<Item.ItemProcess> Processes // The ItemProcesses assigned to this Item - default: new List<Item.ItemProcess>()
 List<IItemProperty> Properties // The properties assigned to this Item. - default: new List<IItemProperty>()
 float ExtraTimeGranted // Customer will wait longer when this Item is ordered. - default: 0f
 ItemValue ItemValue // Sets value for Reward - default: ItemValue.Small
@@ -413,7 +417,7 @@ ItemGroups are (**WIP**)
  * Values with default values
  */
  
-List<ItemGroup.ItemSet> DerivedSets // default: new List<ItemGroup.ItemSet>()
+List<ItemGroup.ItemSet> Sets // default: new List<ItemGroup.ItemSet>()
 bool CanContainSide // When TRUE this ItemGroup can have sides. - default: false
 bool ApplyProcessesToComponents// default: false
 bool AutoCollapsing // default: false
@@ -705,8 +709,8 @@ bool IsUnlockable // default: false
 int MinimumFranchiseTier // default: 0
 bool IsSpecificFranchiseTier // default: false
 float SelectionBias // default: 0f
-List<Unlock> Requires // default: new List<Unlock>()
-List<Unlock> BlockedBy // default: new List<Unlock>()
+List<Unlock> HardcodedRequirements // default: new List<Unlock>()
+List<Unlock> HardcodedBlockers // default: new List<Unlock>()
 
 
 * Unconfirmed information about variable.
@@ -802,7 +806,7 @@ ModularUnlockPacks ...(**WIP**)
 
 ## Overrides
 
-`CustomWorkshopRecipe` has a number of overrides which can be used to alter various aspects of the Custom WorkshopRecipe being registered.
+`CustomModularUnlockPack` has a number of overrides which can be used to alter various aspects of the Custom WorkshopRecipe being registered.
 
 ```cs
  /*

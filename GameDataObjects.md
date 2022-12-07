@@ -57,7 +57,7 @@ public class ExampleAppliance : CustomAppliance
 
     public override void OnRegister(GameDataObject gameDataObject)
     {
-        Mod.Log("Registered: " + gameDataObject.UniqueNameID);
+        Main.instance.Log("Registered: " + gameDataObject.UniqueNameID);
     }
 }
 ```
@@ -66,26 +66,10 @@ public class ExampleAppliance : CustomAppliance
 
 ## Registering Custom GameDataObjects (GDOs)
 
-To register Custom GDOs there are 2 different ways to do it depending on what version of KitchenLib you're using.
-
-### Register with MelonLoader
-
 ```cs
-public class Mod : BaseMod
+public class Main : BaseMod
 {
-    public override void OnInitializeMelon()
-    {
-        AddGameDataObject<GameDataObject>();
-    }
-}
-```
-
-### Register with BepInEx
-
-```cs
-public class Mod : BaseMod
-{
-    void OnStart()
+    protected override void OnInitialise()
     {
         AddGameDataObject<GameDataObject>();
     }

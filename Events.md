@@ -6,18 +6,7 @@ To use Events, you need to create your Event listener ( We suggest creating this
 
 ### MelonLoader
 ```cs
-public override void OnInitializeMelon()
-{
-    Events.BuildGameDataEvent += (s, args) =>
-    {
-        Mod.Log("BuildGameData was called!");
-    };
-}
-```
-
-### BepInEx
-```cs
-public void Start()
+protected override void OnInitialise()
 {
     Events.BuildGameDataEvent += (s, args) =>
     {

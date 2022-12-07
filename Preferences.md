@@ -4,19 +4,8 @@
 
 To setup Preference usage, you'll first need to register your Preference 
 
-### MelonLoader
 ```cs
-public override void OnInitializeMelon()
-{
-    BoolPreference modEnabled = PreferenceUtils.Register<BoolPreference>("examplemod", "modEnabled", "Enabled"); //Register<T>(string modID, string preferenceID, string preferenceName); //Defining the Preference
-    modEnabled.Value = true; //Setting default value
-    PreferenceUtils.Load(); //Loading saved values
-}
-```
-
-### BepInEx
-```cs
-public void Start()
+protected override void OnInitialise()
 {
     BoolPreference modEnabled = PreferenceUtils.Register<BoolPreference>("examplemod", "modEnabled", "Enabled"); //Register<T>(string modID, string preferenceID, string preferenceName); //Defining the Preference
     modEnabled.Value = true; //Setting default value
