@@ -74,6 +74,7 @@ ExitAnimation ExitAnimation // This is the animation played when the Appliance i
 DecorationType ThemeRequired // Determines which cosmetic day your Appliance will spawn in.
 ShopRequirementFilter ShopRequirementFilter // Used to mark Appliances with special conditions to spawn in the shop.
 Item CrateItem // This determines what Item is displayed when the Appliance is in the workshop.
+LocalisationObject<ApplianceInfo> Info // Localisation Info
 
 /*
  * Values with default values
@@ -275,6 +276,7 @@ EffectRepresentations are how Effects are shown.
 string Name // The Name of the EffectRepresentations - default: ""
 string Description // The Description of the EffectRepresentations - default: ""
 string Icon // The Icon of the EffectRepresentations - default: ""
+LocalisationObject<EffectInfo> Info // Localisation Info
 
 * Unconfirmed information about variable.
 ```
@@ -329,7 +331,7 @@ Appliance SpawnHolder // *Which Appliance is used for Spawns
  * Values with default values
  */
 
- List<Item> Spawns // *List of Items to spawn - default: new List<Item>()
+ List<GardenProfile.SpawnProbibility> Spawns // *List of Items to spawn - default: new List<GardenProfile.SpawnProbibility>()
 
 * Unconfirmed information about variable.
 ```
@@ -360,6 +362,7 @@ Item DisposesTo //*Determines what this Item is replaced with when thrown out.
 ItemCategory ItemCategory // Used to make sure Items are in the correct location (ie. Maps, Dishes, etc.)
 ItemStorage ItemStorageFlags // Used to determine where an Item can be stored. (Mostly StackableFood to put Items in Prep Stations)
 Appliance DedicatedAppliance // *The Appliance that is used to get this Item.
+Item ExtendedDirtItem
 
  /*
  * Values with default values
@@ -506,6 +509,7 @@ PlayerCosmetics are the cosmetic outfits the player ( and customers ) can wear
  */
 CosmeticType CosmeticType // The type of Cosmetic
 GameObject Visual // The prefab to be used to display the PlayerCosmetic
+LocalisationObject<CosmeticInfo> Info // Localisation Info
 
 /*
  * Values with default values
@@ -605,6 +609,7 @@ int RequiredResearch // Final reward for the Research - default: 0
 List<IUpgrade> Rewards // default: new List<IUpgrade>()
 List<Research> EnablesResearchOf // default: new List<Research>()
 List<Research> RequiresForResearch // default: new List<Research>()
+LocalisationObject<ResearchLocalisation> Info // Localisation Info
 
 
 * Unconfirmed information about variable.
@@ -699,6 +704,7 @@ Unlocks are a base class for various other unlockables ( it. Cards, Themes, etc.
 UnlockGroup UnlockGroup //
 CardType CardType //
 DishCustomerChange CustomerMultiplier // 
+LocalisationObject<UnlockInfo> Info // Localisation Info
 
  /*
  * Values with default values

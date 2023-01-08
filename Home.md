@@ -35,6 +35,14 @@ namespace ExampleMod
         protected override void OnFrameUpdate() { }
 
         protected override void OnInitialise() { }
+
+        // ---- Workshop Only ----
+        protected override void OnPostActivate(Mod mod) {}
+        
+        protected override void OnPostInject() { }
+        
+        protected override void OnPreInject () { }
+        // ---- Workshop Only ----
     }
 }
 ```

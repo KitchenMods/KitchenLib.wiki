@@ -53,16 +53,6 @@ PlayerPauseView_SetupMenusEvent
     readonly MethodInfo addMenu
     readonly ModuleList module_list
 
-PreferenceMenu_MainMenu_SetupEvent
-    readonly MainMenuView instance
-    readonly MethodInfo addMenu
-    readonly ModuleList module_list
-
-PreferenceMenu_PauseMenu_SetupEvent
-    readonly MainMenuView instance
-    readonly MethodInfo addMenu
-    readonly ModuleList module_list
-
 PreferenceMenu_MainMenu_CreateSubmenusEvent
     readonly Dictionary<Type, Menu<MainMenuAction>> Menus
     readonly Transform Container

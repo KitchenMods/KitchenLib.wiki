@@ -86,14 +86,16 @@ CCausesSpills GetCCausesSpills(int id, float rate, bool overwriteOtherMesses)
 ## MaterialsUtils
 ```cs
 void ApplyMaterial(GameObject prefab, string path, Material[] materials) // Used to apply a Material to a GameObject
+void ApplyMaterial<T>(GameObject prefab, string path, Material[] materials) // Used to apply a Material to a GameObject T = MeshRenderer 
 Material GetExistingMaterial(string materialName) // Used to get an existing Material from the base game
+Material GetCustomMaterial(string materialName) // Used to get a custom Material which has been loaded
 ```
 
 ## PreferenceUtils
 ```cs
 T Register<T>(string modID, string key, string name) // Used to register preference setting
 T Get<T>(string modID, string key) // Used to get preference setting
-void Load(string file = "UserData/KitchenLib/preferences.dat") // used to load preferences from file
+void Load(string file = "UserData/KitchenLib/preferences.dat") // used to load preferences from file ( Mods should not be calling this method unless they are doing something special )
 void Save(string file = "UserData/KitchenLib/preferences.dat") // used to save preferences to file
 ```
 
@@ -115,7 +117,11 @@ Sprite LoadSpriteFromTexture(Texture2D SpriteTexture, float PixelsPerUnit = 100.
 Sprite LoadSpriteFromFile(string FilePath, float PixelsPerUnit = 100.0f)
 Sprite LoadSpriteFromResources(string resourcePath, float PixelsPerUnit = 100.0f)
 byte[] GetResource(Assembly asm, string ResourceName)
-string FindModPath(Assembly assembly, bool isNonWorkshop = false)
+string GetModsFolder()
+Texture2D LoadTextureFromBase64(string base64) // Used to convert Base64 to a Texture2D
+// ---- Workshop Only ----
+string GetWorkshopFolder()
+// ---- Workshop Only ----
 ```
 
 ## SpawnUtils
@@ -124,4 +130,28 @@ Entity SpawnApplianceBlueprintAtPlayer(int id, float priceModifier = 0f, int for
 Entity SpawnApplianceBlueprintAtPlayer<T>(float priceModifier = 0f, int forcePrice = -1) // Used to spawn blueprint at player
 Entity SpawnApplianceBlueprint(int id, float priceModifier = 0f, int forcePrice = -1) // Used to spawn blueprint at random location
 Entity SpawnApplianceBlueprint<T>(float priceModifier = 0f, int forcePrice = -1) // Used to spawn blueprint at random location
+```
+
+# VariousUtils
+```cs
+GetID(string name) // Used to generate a random integer at runtime
+```
+
+# LocalisationUtils
+```cs
+ApplianceInfo CreateApplianceInfo(string name, string description, List<Appliance.Section> sections, List<string> tags)
+CosmeticInfo CreateCosmeticInfo(string name, string description)
+EffectInfo CreateEffectInfo(string name, string description, string icon)
+ProcessInfo CreateProcessInfo(string name, string icon)
+ResearchLocalisation CreateResearchLocalisation(string name, string description, string flavourText)
+UnlockInfo CreateUnlockInfo(string name, string description, string flavourText)
+BasicInfo CreateBasicInfo(string name, string description)
+ContractInfo CreateContractInfo(string name, string description)
+DecorationBonusInfo CreateDecorationBonusInfo(Dictionary<DecorationType, string> icons, Dictionary<DecorationBonus, string> text)
+DictionaryInfo CreateDictionaryInfo(Dictionary<string, string> text)
+EnumInfo<T> CreateEnumInfo<T>(Dictionary<T, string> name) where T : Enum
+EnumBasicInfo<T> CreateEnumBasicInfo<T>(Dictionary<T, GenericLocalisationStruct> text) where T : Enum
+PopupText CreatePopupText(Dictionary<PopupType, PopupDetails> text)
+RecipeInfo CreateRecipeInfo(Dictionary<Dish, string> text)
+TutorialText CreateTutorialText(Dictionary<TutorialMessage, TutorialDetails> text)
 ```
