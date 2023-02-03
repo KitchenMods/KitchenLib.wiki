@@ -7,13 +7,13 @@
 <td colspan="7" style="text-align:center"><h1><b>KitchenLib Wiki</b></h1></td> 
 </tr>
 <tr>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="GameDataObjects.md"><img height="96" width="96" alt="" src="images/hob.png"><br>GameDataObjects</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Events.md"><img height="96" width="96" alt="" src="images/mixer.png"><br>Events</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Materials.MD"><img height="96" width="96" alt="" src="images/flooring.png"><br>Materials</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Menus.MD"><img height="96" width="96" alt="" src="images/nameplate.png"><br>Menus</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Preferences.md"><img height="96" width="96" alt="" src="images/paint.png"><br>Preferences</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Systems.md"><img height="96" width="96" alt="" src="images/grabber.png"><br>Systems</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Utilities.md"><img height="96" width="96" alt="" src="images/wetfloor.png"><br>Utilities</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="GameDataObjects"><img height="96" width="96" alt="" src="images/hob.png"><br>GameDataObjects</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Events"><img height="96" width="96" alt="" src="images/mixer.png"><br>Events</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Materials"><img height="96" width="96" alt="" src="images/flooring.png"><br>Materials</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Menus"><img height="96" width="96" alt="" src="images/nameplate.png"><br>Menus</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Preferences"><img height="96" width="96" alt="" src="images/paint.png"><br>Preferences</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Systems"><img height="96" width="96" alt="" src="images/grabber.png"><br>Systems</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Utilities"><img height="96" width="96" alt="" src="images/wetfloor.png"><br>Utilities</a></td>
 </tr>
 <tr>
 <td style="text-align:center"><a class="is-internal-link is-valid-page" href="https://discord.gg/plateup"><img height="96" width="96" alt="" src="images/official_logo.png"><br>PlateUp! Discord</a></td>
