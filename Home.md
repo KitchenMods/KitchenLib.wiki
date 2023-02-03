@@ -1,65 +1,47 @@
-# KitchenLib Wiki (WIP)
+<table>
+<thead>
+<tr></tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="7" style="text-align:center"><h1><b>KitchenLib Wiki</b></h1></td> 
+</tr>
+<tr>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="GameDataObjects.md"><img height="96" width="96" alt="" src="images/hob.png"><br>GameDataObjects</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Events.md"><img height="96" width="96" alt="" src="images/mixer.png"><br>Events</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Materials.MD"><img height="96" width="96" alt="" src="images/flooring.png"><br>Materials</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Menus.MD"><img height="96" width="96" alt="" src="images/nameplate.png"><br>Menus</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Preferences.md"><img height="96" width="96" alt="" src="images/paint.png"><br>Preferences</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Systems.md"><img height="96" width="96" alt="" src="images/grabber.png"><br>Systems</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Utilities.md"><img height="96" width="96" alt="" src="images/wetfloor.png"><br>Utilities</a></td>
+</tr>
+<tr>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="https://discord.gg/plateup"><img height="96" width="96" alt="" src="images/official_logo.png"><br>PlateUp! Discord</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="https://discord.gg/uPbuYVjJQq"><img height="96" width="96" alt="" src="images/modding_logo.png"><br>Modding Discord</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2898069883"><img height="96" width="96" alt="" src="images/workshop.png"><br>Workshop Mod</a></td>
+</tr>
+<tr>
 
-A library for modding Unity game PlateUp.
+</tbody>
+</table>
 
----
+<br>
+<br>
 
-## Prerequisites
+# KitchenLib
 
-KitchenLib is designed to work with [MelonLoader](https://github.com/LavaGang/MelonLoader), [BepInEx](https://github.com/BepInEx/BepInEx/) or [Steam Workshop](link)
+## What Is KitchenLib?
 
-KitchenLib is split up into 3 different versions, dependant on which modloader you intend to use.
+KitchenLib is a library designed for PlateUp! mod developers to assist in adding things to PlateUp! easily such as Appliances, Items, etc.
 
-We have gone ahed and made it as easy as possible to make mods for all 3 loaders at once.
+## Requirements
 
-## Base Mod Example
+KitchenLib requires [Harmony](https://github.com/pardeike/Harmony) or [HarmonyX](https://github.com/BepInEx/HarmonyX) to funtion properly.
 
-*The following is an example on how to use KitchenLib with your mod. This example will be used throughout this documentation.*
+## How do I use KitchenLib?
 
-`base()` reqires 6 arguments. `string modID`, `string modName`, `string modAuthor`, `string modVersion`, `string compatibleVersions`, `Assembly assembly`.
+KitchenLib can be used in a number of ways, the primary (And only supported way) is to use the builds of KitchenLib intended for the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2898069883).
 
-**You are required to use [Semantic Versioning](https://semver.org/) for PlateUp! Version Compatibility.**
+Whilst KitchenLib still has builds for MelonLoader and BepInEx, these builds are obsolete, not tested, and do not accept bug reports or feature suggestions.
 
-You will also need to `override` the following methods `OnFrameUpdate()`, and `OnInitialise()`
-
-```cs
-using System.Reflection;
-using KitchenLib;
-
-namespace ExampleMod
-{
-    public class Main : BaseMod
-    {
-        public Main() : base("examplemod", "Example Mod", "Author's Name", "1.0.0", ">=1.1.1", Assembly.GetExecutingAssembly()) { }
-
-        protected override void OnFrameUpdate() { }
-
-        protected override void OnInitialise() { }
-
-        // ---- Workshop Only ----
-        protected override void OnPostActivate(Mod mod) {}
-        
-        protected override void OnPostInject() { }
-        
-        protected override void OnPreInject () { }
-        // ---- Workshop Only ----
-    }
-}
-```
-
-## BepInEx
-
-If you're using BepInEx you will need to add the following attributes to your Main class.
-```cs
-    [BepInProcess("PlateUp.exe")]
-    [BepInPlugin("examplemod", "Example Mod", "1.0.0")]
-    public class Main : BaseMod { }
-```
-
-## MelonLoader
-
-If you're using MelonLoader you will need to add the following attributes to your assembly.
-```cs
-[assembly: MelonInfo(typeof(ExampleMod.Main), "Example Mod", "1.0.0", "Author's Name")]
-[assembly: MelonGame("It's Happening", "PlateUp")]
-```
+Everything in this documentation is based off the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2898069883) build of KitchenLib. **We will not provide support for non-workshop related issues**
