@@ -9,18 +9,18 @@
 ### LevelUpgradeSet Overrides
 
 ```cs
-List<LevelUpgrade> Upgrades
+List<LevelUpgrade> Upgrades                                     //
 ```
 
 ### GameDataObject Overrides
 
 ```cs
-int ID
+int ID                                                          // This is the unique identifier for this GameDataObject. This should not be changed.
 ```
 
 ### KitchenLib Overrides
 
 ```cs
-string UniqueNameID
-int BaseGameDataObjectID
+string UniqueNameID                                             // This is used to generate a hashed ID.
+int BaseGameDataObjectID                                        // This is used to use another GameDataObject's values as a base for this GameDataObject.
 ```
