@@ -21,7 +21,6 @@
 <td style="text-align:center"><a class="is-internal-link is-valid-page" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2898069883"><img height="96" width="96" alt="" src="images/workshop.png"><br>Workshop Mod</a></td>
 </tr>
 <tr>
-
 </tbody>
 </table>
 
