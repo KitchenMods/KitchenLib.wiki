@@ -52,41 +52,41 @@ Below are some linked pages related to each type of GameDataObject, the values w
 <tbody>
 <tr>
 <td style="text-align:center"><a class="is-internal-link is-valid-page" href="Appliance"><br>Appliance</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Events"><br>CrateSet</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Decor</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Dish</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="CrateSet"><br>CrateSet</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Decor"><br>Decor</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Dish"><br>Dish</a></td>
 
 </tr>
 <tr>
 
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Effect</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>EffectRepresentation</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>GameDifficultySettings</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>GardenProfile</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Effect"><br>Effect</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="EffectRepresentation"><br>EffectRepresentation</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="GameDifficultySettings"><br>GameDifficultySettings</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="GardenProfile"><br>GardenProfile</a></td>
 
 </tr>
 <tr>
 
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Item</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>ItemGroup</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>LayoutProfile</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>LevelUpgradeSet</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Item"><br>Item</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="ItemGroup"><br>ItemGroup</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="LayoutProfile"><br>LayoutProfile</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="LevelUpgradeSet"><br>LevelUpgradeSet</a></td>
 
 </tr>
 <tr>
 
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>PlayerCosmetic</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Process</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>RandomUpgradeSet</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Research</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="PlayerCosmetic"><br>PlayerCosmetic</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Process"><br>Process</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="RandomUpgradeSet"><br>RandomUpgradeSet</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Research"><br>Research</a></td>
 
 </tr>
 <tr>
 
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Shop</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>ThemeUnlock</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>UnlockCarfd</a></td>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>WorkshopRecipe</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Shop"><br>Shop</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="ThemeUnlock"><br>ThemeUnlock</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="UnlockCard"><br>UnlockCard</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="WorkshopRecipe"><br>WorkshopRecipe</a></td>
 
 </tr>
 <tr>
