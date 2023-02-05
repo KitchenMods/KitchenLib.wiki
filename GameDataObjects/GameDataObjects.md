@@ -51,7 +51,7 @@ Below are some linked pages related to each type of GameDataObject, the values w
 <table>
 <tbody>
 <tr>
-<td style="text-align:center"><a class="is-internal-link is-valid-page" href="GameDataObjects"><br>Appliance</a></td>
+<td style="text-align:center"><a class="is-internal-link is-valid-page" href="Appliance"><br>Appliance</a></td>
 <td style="text-align:center"><a class="is-internal-link is-valid-page" href="Events"><br>CrateSet</a></td>
 <td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Decor</a></td>
 <td style="text-align:center"><a class="is-internal-link is-valid-page" href=""><br>Dish</a></td>
