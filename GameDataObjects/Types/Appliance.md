@@ -116,7 +116,7 @@ public override List<Appliance> Upgrades => new List<Appliance>
 };
 ```
 
-### LocalisedGameDataObject Overrides
+## LocalisedGameDataObject Overrides
 
 ```cs
 // InfoList is used to add localisation to the Appliance.
@@ -143,7 +143,7 @@ public override List<(Locale, ApplianceInfo)> InfoList => new List<(Locale, Appl
 };
 ```
 
-### KitchenLib Overrides
+## KitchenLib Overrides
 
 ```cs
 // UniqueNameID is used to generate the ID of the Appliance. THIS MUST BE UNIQUE!
