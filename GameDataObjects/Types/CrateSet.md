@@ -2,25 +2,20 @@
 
 ## What is an CrateSet?
 
-...
+We don't know much about CrateSets, we believe they are no longer used in the game.
 
-## What overrides can I use?
-
-### CrateSet Overrides
+## Base Overrides
 
 ```cs
-List<Appliance> Options                                         //
+public override List<Appliance> Options => new List<Appliance>
+{
+    (Appliance)GDOUtils.GetExistingGDO(ApplianceReferences.Hob)
+};
 ```
 
-### GameDataObject Overrides
+## KitchenLib Overrides
 
 ```cs
-int ID                                                          // This is the unique identifier for this GameDataObject. This should not be changed.
-```
-
-### KitchenLib Overrides
-
-```cs
-string UniqueNameID                                             // This is used to generate a hashed ID.
-int BaseGameDataObjectID                                        // This is used to use another GameDataObject's values as a base for this GameDataObject.
+// UniqueNameID is used to generate the ID of the GDO. THIS MUST BE UNIQUE!
+public override string UniqueNameID => "My Cool GDO";
 ```

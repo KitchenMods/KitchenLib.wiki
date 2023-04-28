@@ -146,8 +146,8 @@ public override List<(Locale, ApplianceInfo)> InfoList => new List<(Locale, Appl
 ## KitchenLib Overrides
 
 ```cs
-// UniqueNameID is used to generate the ID of the Appliance. THIS MUST BE UNIQUE!
-public override string UniqueNameID => "My Cool Heater";
+// UniqueNameID is used to generate the ID of the GDO. THIS MUST BE UNIQUE!
+public override string UniqueNameID => "My Cool GDO";
 
 // PurchaseCostOverride is used to override the cost set in PriceTier. ( Allows for custom pricing )
 public override int PurchaseCostOverride => 50;

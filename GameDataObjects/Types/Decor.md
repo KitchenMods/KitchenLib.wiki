@@ -2,28 +2,27 @@
 
 ## What is an Decor?
 
-...
+Decor is a cosmetic item which appears in the shop, these are either Floorings or Wallpapers.
 
-## What overrides can I use?
-
-### Decor Overrides
+## Base Overrides
 
 ```cs
-Material Material                                               // This is the Material used for this Decor.
-Appliance ApplicatorAppliance                                   // This is the Appliance used to apply this Decor.
-LayoutMaterialType Type                                         // This is the Type of Decor. 
-bool IsAvailable                                                // When TRUE : this Decor will appear as an option in the shop.
+// Material is used as the visuals of this Decor.
+public override Material Material => MaterialUtils.GetExistingMaterial("Wood - Default");
+
+// ApplicatorAppliance is used to decide which Appliance will be used to apply this Decor.
+public override Appliance ApplicatorAppliance => (Appliance)GDOUtils.GetExistingGDO(ApplianceReferences.FlooringApplicator);
+
+// Type is used to decide if this Decor is a Flooring or Wallpaper
+public override LayoutMaterialType Type => LayoutMaterialType.Floor;
+
+// IsAvailable is used to decide if this Decor can appear in the shop.
+public override bool IsAvailable => true;
 ```
 
-### GameDataObject Overrides
+## KitchenLib Overrides
 
 ```cs
-int ID                                                          // This is the unique identifier for this GameDataObject. This should not be changed.
-```
-
-### KitchenLib Overrides
-
-```cs
-string UniqueNameID                                             // This is used to generate a hashed ID.
-int BaseGameDataObjectID                                        // This is used to use another GameDataObject's values as a base for this GameDataObject.
+// UniqueNameID is used to generate the ID of the GDO. THIS MUST BE UNIQUE!
+public override string UniqueNameID => "My Cool GDO";
 ```
